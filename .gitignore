@@ -1,0 +1,189 @@
+# ==============================================================================
+# ResearchMate AI - Root .gitignore
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Secrets & Environment Files
+# ------------------------------------------------------------------------------
+# Environment configuration files
+.env
+.env.*
+*.env
+*.env.*
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+
+# Sensitive keys, certificates & credentials
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+*.pkcs12
+secrets.json
+client_secrets*.json
+credentials.json
+id_rsa*
+id_ed25519*
+
+# Explicitly whitelist environment templates and examples
+!.env.example
+!*.env.example
+!**/.env.example
+!*.example
+!**/*.example
+!backend/.env.example
+!frontend/.env.example
+
+# ------------------------------------------------------------------------------
+# 2. Python & Backend (backend/)
+# ------------------------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Unit testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.cover
+*.py,cover
+.hypothesis/
+.tox/
+.nox/
+
+# Database / SQLite / Alembic runtime temp
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ------------------------------------------------------------------------------
+# 3. Node & Frontend (frontend/)
+# ------------------------------------------------------------------------------
+# Dependency directories
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+.pnp
+.pnp.js
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store/
+
+# Build artifacts & caches
+dist/
+dist-ssr/
+frontend/dist/
+frontend/dist-ssr/
+build/
+frontend/build/
+.vite/
+frontend/.vite/
+out/
+.next/
+.nuxt/
+
+# Package manager debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Frontend local env & linters
+*.local
+.eslintcache
+.stylelintcache
+.prettiercache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# ------------------------------------------------------------------------------
+# 4. Runtime Uploads, Logs & Storage
+# ------------------------------------------------------------------------------
+# Runtime uploads & documents (preserve directory structure via .gitkeep)
+uploads/*
+!uploads/**/.gitkeep
+!uploads/.gitkeep
+backend/uploads/*
+!backend/uploads/**/.gitkeep
+!backend/uploads/.gitkeep
+
+# Application logs
+logs/
+*.log
+backend/logs/
+frontend/logs/
+
+# ------------------------------------------------------------------------------
+# 5. OS & Editor Junk
+# ------------------------------------------------------------------------------
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+*.bak
